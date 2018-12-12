@@ -13,8 +13,8 @@ Incorporates MongoDB into the application. Allows the embedded database to be cr
 # Exceptions
 There are two exception handlers located within the controller of the project-service.
 
-    *  + BAD REQUEST
-    *  + NOT FOUND
+    *  + BAD_REQUEST
+    *  + NOT_FOUND
 
 These exception handlers are both custom and have models located in the "com.rpm.exceptions" package. If a projects id specified is not correct when performing the different mappings, a NOT FOUND exception will be thrown. A BAD REQUEST exception is thrown when trying to add projects to the database without the required information.
 
