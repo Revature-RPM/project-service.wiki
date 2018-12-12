@@ -4,18 +4,13 @@ This service provides our application with the functionality to process client-s
 
 # Embedded MongoDB
 
-Incorporates MongoDB into the application. Allows the embedded database to be created when the application is launched and saves tables into memory. Records in tables can easily be exposed through those endpoints. When application is closed, the database is removed from memory. Used for storing projects due to the high file size of images and repo links, high scalability, and better than trying to use complex relational mappings in an SQL database
+Incorporates MongoDB into the application. Allows the embedded database to be created when the application is launched and saves tables into memory. Records in tables can easily be exposed through those endpoints. When application is closed, the database is removed from memory.
 
-# Picture Upload
+# Screenshot Upload
+
+When you submit a project you can include screenshots from your production application. The service expects zero or more `MultipartFile`s in the `screenShots` of `FormData` you post to `/projects`. On the Project object returned from the upload, expect `screenShots` to have URLs for your images, stored in a remote S3 bucket.
 
 # Zip Upload
+When you submit a project you should include one or more URLs for your project's GitHub repositories. The service expects them in the `zipLinks` of `FormData` you post to `/projects`. On the Project object returned from the upload, expect different `zipLinks` having URLs for zip archives of each of your repositories, stored in a remote S3 bucket.
 
 # Exceptions
-There are two exception handlers located within the controller of the project-service.
-
-    *  + BAD_REQUEST
-    *  + NOT_FOUND
-
-These exception handlers are both custom and have models located in the "com.rpm.exceptions" package. If a projects id specified is not correct when performing the different mappings, a NOT FOUND exception will be thrown. A BAD REQUEST exception is thrown when trying to add projects to the database without the required information.
-
-
