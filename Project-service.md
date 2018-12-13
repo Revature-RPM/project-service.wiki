@@ -2,6 +2,34 @@
 
 This service provides our application with the functionality to process client-side input through exposed endpoints in a REST-ful manner. User input explicitly references the project services endpoints, passes JSON information, and then adds or modifies project information in persistence-side.
 
+# Exposed Endpoints
+
+Below is a list of exposed endpoints that are accessible from the project service.
+
+**GET**
+<br />
+Retrieve all projects: "/projects/"
+<br />
+Retrieve project based on specified id: "/projects/id/{id}"
+<br />
+Retrieve project based on specified name: "/projects/name/{name}"
+<br />
+Retrieve project based on specified batch: "/projects/batch/{batch}"
+<br />
+Retrieve project based on specified status: "/projects/status/{status}"
+
+**POST**
+<br />
+Add a new project: "/projects/"
+
+**PUT**
+<br />
+Update and existing project based on specified id: "/projects/{id}"
+
+**DELETE**
+<br />
+Delete a project based on specified id: "/projects/id/{id}"
+
 # Embedded MongoDB
 
 Incorporates MongoDB into the application. Allows the embedded database to be created when the application is launched and saves tables into memory. Records in tables can easily be exposed through those endpoints. When application is closed, the database is removed from memory.
@@ -19,3 +47,4 @@ There are two exceptions within the controller of the project-service:
 *  ProjectNotAddedException (BAD_REQUEST)
 
 The models for these exceptions can be found in the "com.rpm.exceptions" package. There is also a model for 'ProjectErrorResponses" that can be found in the "com.rpm.models' package. The exceptions are thrown as a result of incorrect id's specified in the endpoints or missing information when adding a project.
+***
