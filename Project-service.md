@@ -2,6 +2,13 @@
 
 This service provides our application with the functionality to process client-side input through exposed endpoints in a REST-ful manner. User input explicitly references the project services endpoints, passes JSON information, and then gets, adds, updates, or deletes project information on the persistence-side.
 
+# Complete and Incomplete Functionality
+- [x] A trainer or admin can add a new project
+- [x] A trainer or admin can retrieve all projects
+- [x] A trainer or admin can retrieve specific projects
+- [x] A trainer or admin can update a specific project
+- [x] A trainer or admin can delete a specific project
+
 # Exposed Endpoints
 
 Below is a list of exposed endpoints that are accessible from the project service.
