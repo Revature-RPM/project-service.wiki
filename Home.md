@@ -1,1 +1,34 @@
 Welcome to the project-service wiki!
+
+# Objective
+
+This service provides our application with the functionality to process client-side input through exposed endpoints in a REST-ful manner. User input explicitly references the `project-service` endpoints, passes JSON information, and then gets, adds, updates, or deletes project information on the persistence-side.
+
+The following is a list of tasks that need to be completed, the items that are checked have been completed:
+
+- [x] A trainer or admin can add a new project.
+- [x] A trainer or admin can retrieve all projects.
+- [x] A trainer or admin can retrieve specific projects.
+- [x] A trainer or admin can update a specific project.
+- [x] An admin can delete a specific project.
+- [ ] An admin can update the status of a specific project.
+- [ ] Spring Security implementation to protect endpoints from direct access (not through gateway service)
+
+# Embedded MongoDB
+
+Incorporates MongoDB into the application. Allows the embedded database to be created when the application is launched and saves tables into memory. Records in tables can easily be exposed through those endpoints. When application is closed, the database is removed from memory.
+
+# Screenshot Upload
+
+When you submit a project you can include screenshots from your production application. The service expects zero or more `MultipartFile`s in the `screenShots` of `FormData` you POST to `/projects/`. Within the project object returned within the body of the response, expect `screenShots` to have URLs for your images, stored in a remote S3 bucket.
+
+# Zip Upload
+
+When you submit a project you should include one or more URLs for your project's GitHub repositories. The service expects them in the `zipLinks` of `FormData` you POST to `/projects/`. Within the project object returned within the body of the response
+, expect different `zipLinks` having URLs for zip archives of each of your repositories, stored in a remote S3 bucket.
+
+# Exceptions
+
+There are two exceptions within the controller of the project-service:
+*  ProjectNotFoundException (NOT_FOUND)
+*  ProjectNotAddedException (BAD_REQUEST)
