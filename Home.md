@@ -17,7 +17,7 @@ The following is a list of tasks that need to be completed, the items that are c
 
 # Embedded MongoDB
 
-Incorporates MongoDB into the application. Allows the embedded database to be created when the application is launched and saves tables into memory. Records in tables can easily be exposed through those endpoints. When application is closed, the database is removed from memory.
+Incorporates MongoDB into the application. Allows the embedded database to be created when the application is launched and saves tables into memory. Records in tables can easily be exposed through those endpoints. When the application is closed, the database is removed from memory.
 
 # Screenshot Upload
 
