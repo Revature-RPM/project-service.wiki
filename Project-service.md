@@ -15,34 +15,6 @@ This service provides our application with the functionality to process client-s
 - [ ] Patch method to upload the zip file and screenshots.
 - [ ] ProjectDTO should have a builder pattern to reduce complexity of this object's creation.
 
-# Exposed Endpoints
-
-Below is a list of exposed endpoints that are accessible from the project service.
-
-**GET**
-<br />
-Retrieve all projects: "/projects/"
-<br />
-Retrieve project based on specified id: "/projects/id/{id}"
-<br />
-Retrieve project based on specified name: "/projects/name/{name}"
-<br />
-Retrieve project based on specified batch: "/projects/batch/{batch}"
-<br />
-Retrieve project based on specified status: "/projects/status/{status}"
-
-**POST**
-<br />
-Add a new project: "/projects/"
-
-**PUT**
-<br />
-Update and existing project based on specified id: "/projects/{id}"
-
-**DELETE**
-<br />
-Delete a project based on specified id: "/projects/id/{id}"
-
 # Embedded MongoDB
 
 Incorporates MongoDB into the application. Allows the embedded database to be created when the application is launched and saves tables into memory. Records in tables can easily be exposed through those endpoints. When application is closed, the database is removed from memory.
