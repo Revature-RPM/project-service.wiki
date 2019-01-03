@@ -11,8 +11,8 @@ The following is a list of tasks that need to be completed, the items that are c
 - [x] A trainer or admin can retrieve specific projects.
 - [x] A trainer or admin can update a specific project.
 - [x] An admin can delete a specific project.
-- [ ] An admin can update the status of a specific project.
-- [ ] Spring Security implementation to protect endpoints from direct access
+- [x] An admin can update the status of a specific project.
+- [x] Spring Security implementation to protect endpoints from direct access
 - [ ] Implement Swagger for API documentation
 
 # Embedded MongoDB
