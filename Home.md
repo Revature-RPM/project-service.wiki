@@ -14,6 +14,12 @@ The following is a list of tasks that need to be completed, the items that are c
 - [x] An admin can update the status of a specific project.
 - [x] Spring Security implementation to protect endpoints from direct access
 - [ ] Implement Swagger for API documentation
+- [ ] Trainer shouldn't be a string, but it should take in multiple trainer objects that is retrieved from a UserService(Not implemented).
+- [ ] Include transnational annotations to specify propagation and isolation levels on ProjectService.
+- [ ] When you download or upload screenshots or zip files meaningfully exceptions must be thrown.
+- [ ] Screenshots are saved within file system. It should only be saved temporarily then deleted.
+- [ ] Patch method to upload the zip file and screenshots.
+- [ ] ProjectDTO should have a builder pattern to reduce complexity of this object's creation.
 
 # Embedded MongoDB
 
