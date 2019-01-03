@@ -2,19 +2,6 @@
 
 This service provides our application with the functionality to process client-side input through exposed endpoints in a REST-ful manner. User input explicitly references the project services endpoints, passes JSON information, and then gets, adds, updates, or deletes project information on the persistence-side.
 
-# Complete and Incomplete Functionality
-- [x] A trainer or admin can add a new project.
-- [x] A trainer or admin can retrieve all projects.
-- [x] A trainer or admin can retrieve specific projects.
-- [x] A trainer or admin can update a specific project.
-- [x] A trainer or admin can delete a specific project.
-- [ ] Trainer shouldn't be a string, but it should take in multiple trainer objects that is retrieved from a UserService(Not implemented).
-- [ ] Include transnational annotations to specify propagation and isolation levels on ProjectService.
-- [ ] When you download or upload screenshots or zip files meaningfully exceptions must be thrown.
-- [ ] Screenshots are saved within file system. It should only be saved temporarily then deleted.
-- [ ] Patch method to upload the zip file and screenshots.
-- [ ] ProjectDTO should have a builder pattern to reduce complexity of this object's creation.
-
 # Embedded MongoDB
 
 Incorporates MongoDB into the application. Allows the embedded database to be created when the application is launched and saves tables into memory. Records in tables can easily be exposed through those endpoints. When application is closed, the database is removed from memory.
