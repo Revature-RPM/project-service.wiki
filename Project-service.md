@@ -18,4 +18,4 @@ There are two exceptions within the controller of the project-service:
 *  ProjectNotFoundException (NOT_FOUND)
 *  ProjectNotAddedException (BAD_REQUEST)
 
-The models for these exceptions can be found in the "com.rpm.exceptions" package. There is also a model for 'ProjectErrorResponses" that can be found in the "com.rpm.models' package. The exceptions are thrown as a result of incorrect id's specified in the endpoints or missing information when adding a project.
+The models for these exceptions can be found in the "com.rpm.exceptions" package. There is also a model for 'ProjectErrorResponses" that can be found in the "com.rpm.models' package. The exceptions are thrown as a result of incorrect id's specified in the endpoints or missing information when adding a project. [More Information](https://github.com/Revature-RPM/project-service/wiki/Exceptions)
