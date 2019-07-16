@@ -4,6 +4,8 @@ Welcome to the project-service wiki!
 
 This service provides our application with the functionality to process client-side input through exposed endpoints in a RESTful manner. User input explicitly references the `project-service` endpoints, passes JSON information, and then gets, adds, updates, or deletes project information on the persistence-side.
 
+# Complete and Incomplete Functionality
+
 The following is a list of tasks that need to be completed, the items that are checked have been completed:
 
 - [x] A trainer or admin can add a new project.
