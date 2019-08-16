@@ -74,6 +74,43 @@ Listed below are the available endpoints for the `project-service` with inputs, 
 >             timestamp
 >         }
 
+# Retrieve project by userID
+ * **[GET] "/projects/userId/{userId}"**
+ * requires a valid JWT
+### INPUT
+>         {userId}
+### OUTPUT
+>         List<Project> {
+>             "id": String,
+>             "name": String,
+>             "batch": String,
+>             "trainer": String,
+>             "groupMembers": {
+>                 String
+>             },
+>             "screenShots": {
+>                 String 
+>             },
+>             "dataModel": {
+>                 String
+>             },
+>             "zipLinks": {
+>                 String
+>             },
+>             "description": String,
+>             "techStack": String,
+>             "status": String,
+>             "oldProject": {
+>                 Project
+>             }
+>         }
+### EXCEPTIONS 
+>         {
+>             404
+>             There is no project with userId: {userId}, in the database.
+>             timestamp
+>         }
+
 # Retrieve projects by name
  * **[GET] "/projects/name/{name}"**
  * requires a valid JWT
