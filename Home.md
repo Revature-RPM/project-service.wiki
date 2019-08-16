@@ -23,6 +23,10 @@ The following is a list of tasks that need to be completed, the items that are c
 - [ ] Patch method to upload the zip file and screenshots.
 - [x] ProjectDTO should have a builder pattern to reduce complexity of this object's creation.
 
+# Spring Security
+
+The `project-service` employs Spring Security which allows us to restrict endpoints based on whether or not the use has a JWT (JSON Web Token) in the Authorization Header of the request. More information on Spring Security can be found [(HERE)](https://github.com/Revature-RPM/auth-service/wiki/Spring-Security).
+
 # Embedded MongoDB
 
 Incorporates MongoDB into the application. Allows the embedded database to be created when the application is launched and saves tables into memory. Records in tables can easily be exposed through those endpoints. When the application is closed, the database is removed from memory.
