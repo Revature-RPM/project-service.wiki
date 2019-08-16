@@ -25,7 +25,7 @@ The following is a list of tasks that need to be completed, the items that are c
 
 # Spring Security
 
-The `project-service` employs Spring Security which allows us to restrict endpoints based on whether or not the use has a JWT (JSON Web Token) in the Authorization Header of the request. More information on Spring Security can be found [(HERE)](https://github.com/Revature-RPM/auth-service/wiki/Spring-Security).
+The `project-service` employs Spring Security which allows us to restrict endpoints based on whether or not the use has a JWT (JSON Web Token) in the Authorization Header of the request. More information on Spring Security can be found [HERE](https://github.com/Revature-RPM/auth-service/wiki/Spring-Security).
 
 # Embedded MongoDB
 
