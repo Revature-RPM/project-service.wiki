@@ -347,4 +347,29 @@ Listed below are the available endpoints for the `project-service` with inputs, 
 >             404
 >             Project with the id: {id}, cannot be found to delete this project.
 >             timestamp  
+>   
+
+# Submit an Edit Request
+ * **[POST] "/projects/edit/{edit}"**
+ * requires a valid JWT
+### INPUT
+>         {
+>             "name": String,
+>             "batch": String,
+>             "trainer": String,
+>             "groupMembers": {
+>                 String
+>             },
+>             "screenShots": {
+>                 MultipartFile
+>             },
+>             "zipLinks": {
+>                 String
+>             },
+>             "description": String,
+>             "techStack": String,
+>             "status": String
 >         }
+### OUTPUT
+>     true if edit request successful
+      }
