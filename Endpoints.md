@@ -346,8 +346,8 @@ Listed below are the available endpoints for the `project-service` with inputs, 
 >         {
 >             404
 >             Project with the id: {id}, cannot be found to delete this project.
->             timestamp  
->   }
+>             timestamp
+>         }
 
 # Submit an Edit Request
  * **[POST] "/projects/edit/{edit}"**
