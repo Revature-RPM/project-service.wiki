@@ -12,7 +12,7 @@ There is a list of extensions that will **NEED** to be installed in order to run
 ### Microservices/Java
 * SonarLint
 * Spring Boot Dashboard
-* (Optional) Trigger Task On Save
+* Trigger Task On Save
 
 ## Boot-Up
 ### Services
@@ -22,4 +22,37 @@ You will need to clone the ng-ui repo and open it within Visual Studio Code. Onc
 
 ## Formatting
 ### MSA
-There are many ways to formatting into Google-Java-Format but the preferred way is using a jar that Google provides.
+There are many ways to formatting into Google-Java-Format but the preferred way is using a jar that Google provides. To do this, we can do two different ways. The preferred way is using a _task.json_ added to the _.vscode_ folder to allow the IDE to do the formatting for us. You may also download the jar and execute the command for each file you want to convert and that will be fine to format but is less efficient. Below, you will see what the current implementation of the JSON:
+## task.json
+`{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run google java format",
+      "type": "shell",
+      "command": "java -jar '${workspaceFolder}\\.hook-deps\\google-java-format-1.7-all-deps.jar' -replace '${file}'"
+    }
+  ]
+}`
+## Break down of task.json
+The file is formatted as a JSON object with properties that need to be defined and used. We have the property `version` to use for the type of task.json parser that we will be relying on. There will then be a `tasks` property that will have a list of all our tasks. A single task will be enclosed  with `{ }` and have properties with it.
+### Break down of task properties
+* label - contains the name of the task for usage within the IDE and tasker
+* type - the type of environment needed in order for the command to be ran. ex: python, shell, npm, etc.
+* command - the command that will be written/ran in the environment specified in the type.
+
+## Trigger Task On Save
+The task, by itself, can not be automatically and must be executed in some way. There are ways to make the task a watcher but it requires a specific linter or formatter that is installed to call the task. As we are using this task to format the file upon save, we can use the extension _Trigger Task On Save_. We set up this trigger through our settings.json OR through the tab bar **File->Preferences->Settings->Extensions->Trigger Task On Save**. Just write the name of the task within the `Selected Task` field. For the final change we need to make in order for this to work needs to be done in the `settings.json`. Underneath the `Tasks` field, click on `Edit in Settings.json` which will open up a new tab with two panes. Scroll all the way to the bottom of the right pane until you get to the end of the json file and replace the triggerTaskOnSave.tasks with the code below:
+`
+"triggerTaskOnSave.tasks": {
+        "build": [
+            "**/*.java"
+        ],
+        "test": [
+            "**/*.java"
+        ]
+    },
+`
+This will run the task whenever saving a java file. 
+# Helpful links
+## [Task.json](https://code.visualstudio.com/docs/editor/tasks#_background-watching-tasks)
