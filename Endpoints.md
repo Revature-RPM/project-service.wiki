@@ -44,10 +44,10 @@ Values can be any value so long as it can be used to uniquely identify a project
 >        "oldProject": null
 >     }
 ### EXCEPTIONS
->         {
->           400
->           An invalid request was made due to missing fields or values.
->          }
+>     {
+>          400
+>          An invalid request was made due to missing fields or values.
+>     }
 
 # Retrieve project by ID
  `/projects/id/{id}`
