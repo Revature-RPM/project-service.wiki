@@ -34,6 +34,7 @@ There are many ways to formatting into Google-Java-Format but the preferred way 
     }
   ]
 }```
+
 ## Break down of task.json
 The file is formatted as a JSON object with properties that need to be defined and used. We have the property `version` to use for the type of task.json parser that we will be relying on. There will then be a `tasks` property that will have a list of all our tasks. A single task will be enclosed  with `{ }` and have properties with it.
 ### Break down of task properties
@@ -43,7 +44,7 @@ The file is formatted as a JSON object with properties that need to be defined a
 
 ## Trigger Task On Save
 The task, by itself, can not be automatically and must be executed in some way. There are ways to make the task a watcher but it requires a specific linter or formatter that is installed to call the task. As we are using this task to format the file upon save, we can use the extension _Trigger Task On Save_. We set up this trigger through our settings.json OR through the tab bar **File->Preferences->Settings->Extensions->Trigger Task On Save**. Just write the name of the task within the `Selected Task` field. For the final change we need to make in order for this to work needs to be done in the `settings.json`. Underneath the `Tasks` field, click on `Edit in Settings.json` which will open up a new tab with two panes. Scroll all the way to the bottom of the right pane until you get to the end of the json file and replace the triggerTaskOnSave.tasks with the code below:
-`
+```
 "triggerTaskOnSave.tasks": {
         "build": [
             "**/*.java"
@@ -52,7 +53,7 @@ The task, by itself, can not be automatically and must be executed in some way. 
             "**/*.java"
         ]
     },
-`
+```
 This will run the task whenever saving a java file. 
 # Helpful links
 ## [Task.json](https://code.visualstudio.com/docs/editor/tasks#_background-watching-tasks)
