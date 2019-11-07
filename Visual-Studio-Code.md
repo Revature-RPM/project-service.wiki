@@ -24,7 +24,7 @@ You will need to clone the ng-ui repo and open it within Visual Studio Code. Onc
 ### MSA
 There are many ways to formatting into Google-Java-Format but the preferred way is using a jar that Google provides. To do this, we can do two different ways. The preferred way is using a _task.json_ added to the _.vscode_ folder to allow the IDE to do the formatting for us. You may also download the jar and execute the command for each file you want to convert and that will be fine to format but is less efficient. Below, you will see what the current implementation of the JSON:
 ## task.json
-`{
+```{
   "version": "2.0.0",
   "tasks": [
     {
@@ -33,7 +33,7 @@ There are many ways to formatting into Google-Java-Format but the preferred way 
       "command": "java -jar '${workspaceFolder}\\.hook-deps\\google-java-format-1.7-all-deps.jar' -replace '${file}'"
     }
   ]
-}`
+}```
 ## Break down of task.json
 The file is formatted as a JSON object with properties that need to be defined and used. We have the property `version` to use for the type of task.json parser that we will be relying on. There will then be a `tasks` property that will have a list of all our tasks. A single task will be enclosed  with `{ }` and have properties with it.
 ### Break down of task properties
