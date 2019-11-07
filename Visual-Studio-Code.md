@@ -15,13 +15,13 @@ There is a list of extensions that will **NEED** to be installed in order to run
 
 ## Boot-Up
 ### Services
-After cloning the repos, open up meta-repo in visual studio code. The extensions you have installed should show you two panels below your explorer window named **Spring-Boot Dashboard** and **Sonarlint Rules**. It will take a few seconds to load in all the resources and assets required of the project. Once done loading, you will see that there are spring boot applications within the Spring Boot Dashboard. By right-clicking on one of them, you will see a tool-tip with _start_ and _debug_. You will _start_ all services BESIDES config-service, as it is currently running on a EC2 owned by Revature.
+After cloning the repos, open up meta-repo in Visual Studio Code. The extensions you have installed should show you two panels below your explorer window named **Spring-Boot Dashboard** and **Sonarlint Rules**. It will take a few seconds to load in all the resources and assets required for the project. Once done loading, you will see there are spring boot applications within the Spring Boot Dashboard. By right-clicking on one of them, you will see a tool-tip with _start_ and _debug_. You will _start_ all services EXCEPT config-service, as it is currently running on a EC2 owned by Revature.
 ### Angular
 You will need to clone the ng-ui repo and open it within Visual Studio Code. Once you have done that, you may open a terminal, either within VS Code or through your file explorer, and type `ng serve --open` to start the application.
 
 ## Formatting
 ### MSA
-There are many ways to formatting into Google-Java-Format but the preferred way is using a jar that Google provides. To do this, we can do two different ways. The preferred way is using a _task.json_ added to the _.vscode_ folder to allow the IDE to do the formatting for us. You may also download the jar and execute the command for each file you want to convert and that will be fine to format but is less efficient. Below, you will see what the current implementation of the JSON:
+There are many ways of formatting into [Google's Java Style](https://google.github.io/styleguide/javaguide.html), but the preferred way is using a JAR that Google provides. This is achievable in two different ways. The preferred way is using a _task.json_ added to the _.vscode_ folder to allow the IDE to do the formatting for us. You may also download the JAR and execute the command for each file you want to convert. That will be fine to format but is less efficient. Below, you will see what the current implementation of the JSON:
 ## task.json
 ```
 {
@@ -30,7 +30,7 @@ There are many ways to formatting into Google-Java-Format but the preferred way 
     {
       "label": "Run google java format",
       "type": "shell",
-      "command": "java -jar '${workspaceFolder}\\.hook-deps\\google-java-format-1.7-all-deps.jar' -replace '${file}'"
+      "command": "java -jar '${workspaceFolder}\\.env-config\\google-java-format-1.7-all-deps.jar' -replace '${file}'"
     }
   ]
 }
@@ -39,7 +39,7 @@ There are many ways to formatting into Google-Java-Format but the preferred way 
 ## Break down of task.json
 The file is formatted as a JSON object with properties that need to be defined and used. We have the property `version` to use for the type of task.json parser that we will be relying on. There will then be a `tasks` property that will have a list of all our tasks. A single task will be enclosed by `{ }` and have properties with it.
 ### Break down of task properties
-* label - contains the name of the task for usage within the IDE and tasker
+* label - contains the name of the task for usage within the IDE and tasker.
 * type - the type of environment needed in order for the command to be ran. ex: python, shell, npm, etc.
 * command - the command that will be written/ran in the environment specified in the type.
 
