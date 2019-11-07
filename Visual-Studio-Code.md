@@ -33,7 +33,8 @@ There are many ways to formatting into Google-Java-Format but the preferred way 
       "command": "java -jar '${workspaceFolder}\\.hook-deps\\google-java-format-1.7-all-deps.jar' -replace '${file}'"
     }
   ]
-}```
+}
+```
 
 ## Break down of task.json
 The file is formatted as a JSON object with properties that need to be defined and used. We have the property `version` to use for the type of task.json parser that we will be relying on. There will then be a `tasks` property that will have a list of all our tasks. A single task will be enclosed  with `{ }` and have properties with it.
