@@ -1,5 +1,5 @@
 Listed below are the available endpoints for the `project-service` with inputs, outputs, and exceptions.
-**NOTE:** The documented request mapping use usage message notation to differentiate between required and optional parameters. You can read more about it [here] <https://en.wikipedia.org/wiki/Usage_message>. A mapping that uses path variables uses {} to denote them.
+**NOTE:** The documented request mapping use usage message notation to differentiate between required and optional parameters. You can read more about it [here](https://en.wikipedia.org/wiki/Usage_message). Path variables in mappings are enclosed in braces, `{}`.
 
 # Get Mappings
  `/project/q?field=<fieldName>value=[valueName]`
@@ -17,13 +17,12 @@ Values can be any value so long as it can be used to uniquely identify a project
 ### INPUT
 >       {nothing} 
 ### OUTPUT
-> [
->    {
->        "id": "5dc47421197538793c2a1f42",
->        "name": "Project name",
->        "batch": "1810-Oct08-Java",
->        "trainer": "Trainer Name",
->        "groupMembers": [
+>     {
+>          "id": "5dc47421197538793c2a1f42",
+>          "name": "Project name",
+>          "batch": "1810-Oct08-Java",
+>         "trainer": "Trainer Name",
+>         "groupMembers": [
 >            "Member1",
 >            "Member2",
 >            "Member3"
@@ -43,8 +42,7 @@ Values can be any value so long as it can be used to uniquely identify a project
 >        "status": "Pending",
 >        "userId": 1,
 >        "oldProject": null
->    }
-> ]
+>     }
 ### EXCEPTIONS
 >         {
 >           400
