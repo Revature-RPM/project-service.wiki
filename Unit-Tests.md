@@ -1,0 +1,2 @@
+## About
+Unit tests are important in order to provide a concrete structure within the application that the code currently implemented works the way intended. Writing unit tests is a requirement for the project-service and must use the convention.
