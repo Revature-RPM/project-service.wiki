@@ -38,7 +38,7 @@ There are many ways to formatting into Google-Java-Format but the preferred way 
 ```
 
 ## Break down of task.json
-The file is formatted as a JSON object with properties that need to be defined and used. We have the property `version` to use for the type of task.json parser that we will be relying on. There will then be a `tasks` property that will have a list of all our tasks. A single task will be enclosed  with `{ }` and have properties with it.
+The file is formatted as a JSON object with properties that need to be defined and used. We have the property `version` to use for the type of task.json parser that we will be relying on. There will then be a `tasks` property that will have a list of all our tasks. A single task will be enclosed by `{ }` and have properties with it.
 ### Break down of task properties
 * label - contains the name of the task for usage within the IDE and tasker
 * type - the type of environment needed in order for the command to be ran. ex: python, shell, npm, etc.
