@@ -1,44 +1,58 @@
 Listed below are the available endpoints for the `project-service` with inputs, outputs, and exceptions.
+**NOTE:** The documented request mapping use usage message notation to differentiate between required and optional parameters. You can read more about it [here] <https://en.wikipedia.org/wiki/Usage_message>. A mapping that uses path variables uses {} to denote them.
 
-# Retrieve all projects
- * **[GET] "/projects/"**
+# Get Mappings
+ `/project/q?field=<fieldName>value=[valueName]`
  * requires a valid JWT
+ * Field can be
+      * status
+      * name
+      * trainer
+      * techStack
+      * batch
+      * userId
+      * all
+
+Values can be any value so long as it can be used to uniquely identify a project and is viable for the corresponding service layer method. An example of an invalid value is using `d8451749883a3a527` as a value parameter for a query with `field=trainer`.
 ### INPUT
 >       {nothing} 
 ### OUTPUT
->         List<Project> {
->             "id": String,
->             "name": String,
->             "batch": String,
->             "trainer": String,
->             "groupMembers": {
->                 String
->             },
->             "screenShots": {
->                 String 
->             },
->             "dataModel": {
->                 String
->             },
->             "zipLinks": {
->                 String
->             },
->             "description": String,
->             "techStack": String,
->             "status": String,
->             "oldProject": {
->                 Project
->             }
->         }
+> [
+>    {
+>        "id": "5dc47421197538793c2a1f42",
+>        "name": "Project name",
+>        "batch": "1810-Oct08-Java",
+>        "trainer": "Trainer Name",
+>        "groupMembers": [
+>            "Member1",
+>            "Member2",
+>            "Member3"
+>        ],
+>        "screenShots": [
+>            "fake-screen-link"
+>        ],
+>        "dataModel": [
+>            "fake-data-model.sql"
+>        ],
+>        "zipLinks": [
+>            "fake-zip-link1",
+>            "fake-zip-link2"
+>        ],
+>        "description": "A description of the project goes here.",
+>        "techStack": "Java/J2EE",
+>        "status": "Pending",
+>        "userId": 1,
+>        "oldProject": null
+>    }
+> ]
 ### EXCEPTIONS
 >         {
->           404
->           There are no projects in the database
->           timestamp
+>           400
+>           An invalid request was made due to missing fields or values.
 >          }
 
 # Retrieve project by ID
- * **[GET] "/projects/id/{id}"**
+ `/projects/id/{id}`
  * requires a valid JWT
 ### INPUT
 >         {id}
@@ -68,17 +82,17 @@ Listed below are the available endpoints for the `project-service` with inputs, 
 >             }
 >         }
 ### EXCEPTIONS 
->         {
->             404
->             There is no project with id: {id}, in the database.
->             timestamp
->         }
+> {
+>    "status": 404,
+>    "message": "There is no project with id: {id}, in the database.",
+>    "timeStamp": 1573166018047
+> }
 
-# Retrieve project by userID
- * **[GET] "/projects/userId/{userId}"**
+# Retrieve image resource
+ `/project/image-resource`
  * requires a valid JWT
 ### INPUT
->         {userId}
+>         {nothing}
 ### OUTPUT
 >         List<Project> {
 >             "id": String,
