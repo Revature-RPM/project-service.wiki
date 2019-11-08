@@ -93,8 +93,9 @@ Values can be any value so long as it can be used to uniquely identify a project
 >     }
 ### EXCEPTIONS
 >     {
->          400
->          An invalid request was made due to missing fields or values.
+>          "status": 404,
+>          "message": "There is no {field} named: {value}, in the database.",
+>          "timeStamp": 1573190567206
 >     }
 
 ## Retrieve project by ID
@@ -128,11 +129,11 @@ Values can be any value so long as it can be used to uniquely identify a project
 >             }
 >         }
 ### EXCEPTIONS 
-> {
->    "status": 404,
->    "message": "There is no project with id: {id}, in the database.",
->    "timeStamp": 1573166018047
-> }
+>      {
+>           "status": 404,
+>           "message": "There is no project with id: {id}, in the database.",
+>           "timeStamp": 1573166018047
+>     }
 
 ## Retrieve image resource
  `/project/image-resource`
@@ -270,88 +271,87 @@ Values can be any value so long as it can be used to uniquely identify a project
 ### EXCEPTIONS    
 >         projectDTO.getBatch == null or isEmpty()
 >         {
->             400
->             The batch input cannot be null when adding a project
->             time
+>             "status": 400,
+>             "message": The batch input cannot be null when adding a project,
+>             "timeStamp": 1573179780416
 >         }
 
 >         projectDTO.getName == null or isEmpty()
 >         {
->             400
->             The name input cannot be null when adding a project 
->             time 
+>             "status": 400,
+>             "message": The name input cannot be null when adding a project, 
+>             "timeStamp": 1573179780416
 >         }
 
 >         projectDTO.getTechStack == null or isEmpty()
 >         {
->             400
->             The tech stack input cannot be null when adding a project 
->             time 
+>             "status": 400,
+>             "message": The tech stack input cannot be null when adding a project 
+>             "timeStamp": 1573179780416
 >         }
 
 
 >         projectDTO.getDescription == null or isEmpty()
 >         {
->             400
->             Required String parameter 'description' is not present
->             time 
+>             "status": 400,
+>             "message": Required String parameter 'description' is not present,
+>             "timeStamp": 1573179780416
 >         }
 
 >         projectDTO.getTrainer == null or isEmpty()
 >         {
->             400
->             Required String parameter 'trainer' is not present
->             time 
+>             "status": 400,
+>             "message": Required String parameter 'trainer' is not present,
+>             "timeStamp": 1573179780416
+>         }
+
+>         projectDTO.getStatus == null or isEmpty()
+>         {
+>             "status": 400,
+>             "message": Required String parameter 'status' is not present,
+>             "timeStamp": 1573179780416
 >         }
 
 >         projectDTO.getGroupMembers == null or isEmpty()
 >         {
->             400
->             Required String parameter 'groupMembers' is not present
->             time 
+>             "status": 400,
+>             "message": Required String parameter 'groupMembers' is not present,
+>             "timeStamp": 1573179780416
 >         }
 
 >         projectDTO.getDataModel == null or isEmpty()
 >         {
->             400
->             Required String parameter 'dataModel' is not present
->             time 
+>             "status": 400,
+>             "message": Required String parameter 'dataModel' is not present,
+>             "timeStamp": 1573179780416
 >         }
 
 >         projectDTO.getScreenShots == null or isEmpty()
 >         {
->             400
->             Required String parameter 'Screenshots' is not present
->             time 
+>             "status": 400,
+>             "message": Required String parameter 'Screenshots' is not present,
+>             "timeStamp": 1573179780416
 >         }
 
 >         projectDTO.getZipLinks == null or isEmpty()
 >         {
->             400
->             Required String parameter 'zipLinks' is not present
->             time 
+>             "status": 400,
+>             "message": Required String parameter 'zipLinks' is not present,
+>             "timeStamp": 1573179780416
 >         }
 
 >         projectDTO.getTechStack == null or isEmpty()
 >         {
->             400
->             Required String parameter 'techStack' is not present
->             time 
+>             "status": 400,
+>             "message": Required String parameter 'techStack' is not present,
+>             "timeStamp": 1573179780416
 >         }
 
 >         projectDTO.getUserId == null or isEmpty()
 >         {
->             400
->             Required Integer parameter 'userId' is not present
->             time 
->         }
-
-
->         projectDTO.getTechStack == null or isEmpty()
->         {
->             400
->             Required String parameter 'techStack' is not present
->             time 
+>             "status": 400,
+>             "message": Required Integer parameter 'userId' is not present,
+>             "timeStamp": 1573179780416
 >         }
 
 # PUT Mappings
@@ -388,18 +388,18 @@ Values can be any value so long as it can be used to uniquely identify a project
 >         true if the project updated 
 ### EXCEPTIONS
 >         if project id doesn't exist 
->             {
->                 404
->                 Project with id: {id}, cannot be found to update this project
->                 timestamp 
->             }
+>         {
+>             "status": 404,
+>             "message": Project with id: {id}, cannot be found to update this project,
+>             "timeStamp": 1573179780416
+>         }
 
 >         if the status is not a valid status (NEEDS TO CHANGE TO A DIFFERENT CODE)
->             {
->                 400
->                 Status: {status}, is unacceptable. 
->                 timestamp  
->             }
+>         {
+>              "status": 400
+>              "message": {status}, is unacceptable. 
+>             "timeStamp": 1573179780416
+>         }
 
 # DELETE Mappings
 ## Delete a project
@@ -411,8 +411,8 @@ Values can be any value so long as it can be used to uniquely identify a project
 >         true if deleted 
 ### EXCEPTIONS
 >         {
->             404
->             Project with the id: {id}, cannot be found to delete this project.
->             timestamp
+>             "status": 404,
+>             "message": Project with the id: {id}, cannot be found to delete this project,
+>             "timeStamp": 1573179780416
 >         }
       
