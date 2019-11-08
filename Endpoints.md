@@ -14,19 +14,15 @@ Listed below are the available endpoints for the `project-service` with inputs, 
           1. [Input](#input-1)
           2. [Output](#output-1)
           3. [Exceptions](#exceptions-1)
-     3. [Retrieve image resource](#retrieve-image-resource)
-          1. [Input](#input2)
-          2. [Output](#output-2)
-          3. [Exceptions](#exceptions-2)
-     4. [Retrieve data models](#retrieve-data-models)
+     3. [Retrieve data models](#retrieve-data-models)
           1. [Input](#input-3)
           2. [Output](#output-3)
           3. [Exceptions](#exceptions-3)
-     5. [Retrieve project zip files](#retrieve-project-zip-files)
+     4. [Retrieve project zip files](#retrieve-project-zip-files)
           1. [Input](#input-4)
           2. [Output](#output-4)
           3. [Exceptions](#exceptions-4)
-     6. [Retrieve project's screenshots](#retrieve-project's-screenshots)
+     5. [Retrieve project's screenshots](#retrieve-project's-screenshots)
           1. [Input](#input-5)
           2. [Output](#output-5)
           3. [Exceptions](#exceptions-5)
@@ -134,45 +130,6 @@ Values can be any value so long as it can be used to uniquely identify a project
 >           "message": "There is no project with id: {id}, in the database.",
 >           "timeStamp": 1573166018047
 >     }
-
-## Retrieve image resource
- `/project/image-resource`
- * requires a valid JWT
-### INPUT
->         {nothing}
-### OUTPUT
->         List<Project> {
->             "id": String,
->             "name": String,
->             "batch": String,
->             "trainer": String,
->             "groupMembers": {
->                 String
->             },
->             "screenShots": {
->                 String 
->             },
->             "dataModel": {
->                 String
->             },
->             "zipLinks": {
->                 String
->             },
->             "description": String,
->             "techStack": String,
->             "status": String,
->             "oldProject": {
->                 Project
->             }
->         }
-### EXCEPTIONS 
-     {
-       "timestamp": "2019-11-08T01:03:24.445+0000",
-       "status": 500,
-       "error": "Internal Server Error",
-       "message": "ServletContext resource [/src/main/resources/screenshot.txt] cannot be resolved to URL because it does not exist",
-       "path": "/image-resource"
-     }
 
 ## Retrieve data models
  `/project/downloads/datamodels/{id}`
