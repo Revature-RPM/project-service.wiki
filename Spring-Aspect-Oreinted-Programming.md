@@ -4,19 +4,19 @@ Spring AOP is Spring's implementation of Aspect Oriented Programming. The main k
 
 # Aspect
 
-The "aspect" is the singular concern of AOP, similar to how objects are the single units of OOP. An aspect is a single task that may be repeated in multiple methods and layers of the application. A simple example may include printing out to the console the names of methods being called. A more useful version of this would be to log inputs and outputs of methods being called.
+The aspect is the singular concern of AOP, similar to how objects are the single units of OOP. An aspect is a single task that may be repeated in multiple methods and layers of the application. A simple example may include printing out to the console the names of methods being called. A more useful version of this would be logging inputs and outputs of methods.
 
 Within RPM there are two aspects: AuthAspects in the `auth-service` and ProjectAspects in the `project-service`. These log information before methods, after returning from methods, and whenever exceptions are thrown.
 
-# Joinpoint
+# Join Points
 
-A "joinpoint" is a point during the execution of a program, such as execution of a method or the handling of an exception. In Spring AOP, a JoinPoint always represents a method execution. Joinpoints are determined by the "pointcut" and are more conceptual than concrete objects. Joinpoints aren't explicitly defined by a developer, and are instead discovered by a pointcut.
+A JoinPoint is a point during the execution of a program, such as execution of a method or the handling of an exception. In Spring AOP, a join point always represents a method's execution. Join points are determined by the pointcut and are more conceptual than concrete objects. Join points are not explicitly defined by a developer, and are instead matched by a pointcut.
 
-# Pointcut
+# Pointcuts
 
-"A Pointcut is a predicate that helps match an Advice to be applied by an Aspect at a particular JoinPoint." (This expression is the technical way that pointcuts are often described but it is hard to understand without already conceptually understanding the concept of a predicate, such as the Predicate interface from lambda expressions in Java [(link 1)](https://www.boraji.com/java-8-predicate-example). A simpler way of thinking about a pointcut is analogous to a regex or regular expression [(link 2)](https://en.wikipedia.org/wiki/Regular_expression).)
+"A Pointcut is a predicate that helps match an Advice to be applied by an Aspect at a particular JoinPoint." This expression is the technical description of pointcuts, but it is hard to understand without a conceptual understanding  of the concept of a predicate. One example of a predicate is the [predicate interface](https://www.boraji.com/java-8-predicate-example) from lambda expressions in Java. Pointcuts can also be thought of as analogous to a [regular expression](https://en.wikipedia.org/wiki/Regular_expression) or regex.
 
-A pointcut is an expression that works as a filter during runtime. It will designate what packages and methods to look for during runtime and only reacts when the criteria for the expression is met. In the RPM, there are two pointcuts (one for each aspect) but more can be used as necessary. Currently, they are predefined using the @Pointcut annotation, which is optional:
+A Pointcut is an expression that works as a filter during runtime. It will designate what packages and methods to look for during runtime and only reacts when the criteria for the expression is met. In RPM, there are two pointcuts (one for each aspect), but more can be used as necessary. Currently, they are predefined using the @Pointcut annotation, which is optional:
 ```java
     @Pointcut("execution(* com.revature..*(..))")
         public void logAll() {
