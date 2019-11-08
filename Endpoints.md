@@ -99,7 +99,7 @@ Values can be any value so long as it can be used to uniquely identify a project
 >     }
 
 ## Retrieve project by ID
- `/projects/id/{id}`
+ `/project/id/{id}`
  * requires a valid JWT
 ### INPUT
 >         {id}
@@ -175,7 +175,7 @@ Values can be any value so long as it can be used to uniquely identify a project
      }
 
 ## Retrieve data models
- `/projects/downloads/datamodels/{id}`
+ `/project/downloads/datamodels/{id}`
  * requires a valid JWT
 ### INPUT
 >         {id}
@@ -192,7 +192,7 @@ Values can be any value so long as it can be used to uniquely identify a project
 >     }
 
 # Retrieve project zip files
- `/projects/downloads/ziplinks/{id}`
+ `/project/downloads/ziplinks/{id}`
  * requires a valid JWT
 ### INPUT
 >         {id}
@@ -206,7 +206,7 @@ Values can be any value so long as it can be used to uniquely identify a project
 >     }
 
 ## Retrieve project's screenshots
- `/projects/downloads/screenshots/{id}`
+ `/project/downloads/screenshots/{id}`
  * requires a valid JWT
 ### INPUT
 >         {id}
@@ -403,7 +403,7 @@ Values can be any value so long as it can be used to uniquely identify a project
 
 # DELETE Mappings
 ## Delete a project
- * `/projects/id/{id}`
+ * `/project/id/{id}`
  * requires a valid JWT
 ### INPUT
 >         {id}
