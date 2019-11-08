@@ -6,38 +6,38 @@ Listed below are the available endpoints for the `project-service` with inputs, 
 <p>
 
 1. [GET Mappings](#get-mappings)
-     1. [Find by property or all](#find-by-property-or-all)
+     1. [Get Project By Field Value](#get-project-by-field-value)
           1. [Input](#input)
           2. [Output](#output)
           3. [Exceptions](#exceptions)
-     2. [Retrieve project by ID](#retrieve-project-by-id)
+     2. [Get Project By ID](#get-project-by-id)
           1. [Input](#input-1)
           2. [Output](#output-1)
           3. [Exceptions](#exceptions-1)
-     3. [Retrieve data models](#retrieve-data-models)
+     3. [Download Data Models](#download-data-models)
           1. [Input](#input-3)
           2. [Output](#output-3)
           3. [Exceptions](#exceptions-3)
-     4. [Retrieve project zip files](#retrieve-project-zip-files)
+     4. [Download Zip Links](#download-zip-links)
           1. [Input](#input-4)
           2. [Output](#output-4)
           3. [Exceptions](#exceptions-4)
-     5. [Retrieve project's screenshots](#retrieve-project's-screenshots)
+     5. [Download Project Screenshots](#download-project-screenshots)
           1. [Input](#input-5)
           2. [Output](#output-5)
           3. [Exceptions](#exceptions-5)
 2. [POST Mappings](#post-mappings)
-     1. [Add a project](#add-a-project)
+     1. [Add a Project](#add-a-project)
           1. [Input](#input-6)
           2. [Output](#output-6)
           3. [Exceptions](#exceptions-6)
 3. [PUT Mappings](#put-mappings)
-     1. [Update project info](#update-project-info)
+     1. [Update a Project](#update-a-project)
           1. [Input](#input-7)
           2. [Output](#output-7)
           3. [Exceptions](#exceptions-7)
 4. [DELETE Mappings](#delete-mappings)
-     1. [Delete a project](#delete-a-project)
+     1. [Delete a Project](#delete-a-project)
           1. [Input](#input-8)
           2. [Output](#output-8)
           3. [Exceptions](#exceptions-8)
@@ -45,7 +45,7 @@ Listed below are the available endpoints for the `project-service` with inputs, 
 </details>
 
 # GET Mappings
-## Find by property or all
+## Get Project By Field Value
  Endpoint: `/project/q?field=<fieldName>&value=[valueName]`
  * requires a valid JWT
  * Field can be
@@ -94,7 +94,7 @@ Values can be any value so long as it can be used to uniquely identify a project
 >          "timeStamp": 1573190567206
 >     }
 
-## Retrieve project by ID
+## Get Project By ID
  Endpoint: `/project/id/{id}`
  * requires a valid JWT
 ### INPUT
@@ -131,7 +131,7 @@ Values can be any value so long as it can be used to uniquely identify a project
 >           "timeStamp": 1573166018047
 >     }
 
-## Retrieve data models
+## Download Data Models
  Endpoint: `/project/downloads/datamodels/{id}`
  * requires a valid JWT
 ### INPUT
@@ -148,7 +148,7 @@ Values can be any value so long as it can be used to uniquely identify a project
 >         "timeStamp": 1573179780416
 >     }
 
-# Retrieve project zip files
+# Download Zip Links
  Endpoint: `/project/downloads/ziplinks/{id}`
  * requires a valid JWT
 ### INPUT
@@ -162,7 +162,7 @@ Values can be any value so long as it can be used to uniquely identify a project
 >         "timeStamp": 1573179780416
 >     }
 
-## Retrieve project's screenshots
+## Download Project Screenshots
  Endpoint: `/project/downloads/screenshots/{id}`
  * requires a valid JWT
 ### INPUT
@@ -179,7 +179,7 @@ Values can be any value so long as it can be used to uniquely identify a project
 >     }
 
 # POST Mappings
-## Add a project
+## Add a Project
  Endpoint: `/project`
  * requires a valid JWT
 ### INPUT
@@ -312,7 +312,7 @@ Values can be any value so long as it can be used to uniquely identify a project
 >         }
 
 # PUT Mappings
-## Update project info
+## Update a Project
  Endpoint: `/project/{id}`
  * requires a valid JWT
  * Must have role of ADMIN
@@ -359,7 +359,7 @@ Values can be any value so long as it can be used to uniquely identify a project
 >         }
 
 # DELETE Mappings
-## Delete a project
+## Delete a Project
  Endpoint: `/project/id/{id}`
  * requires a valid JWT
 ### INPUT
