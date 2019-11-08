@@ -46,7 +46,7 @@ Listed below are the available endpoints for the `project-service` with inputs, 
 
 # GET Mappings
 ## Find by property or all
- `/project/q?field=<fieldName>&value=[valueName]`
+ Endpoint: `/project/q?field=<fieldName>&value=[valueName]`
  * requires a valid JWT
  * Field can be
       * status
@@ -95,7 +95,7 @@ Values can be any value so long as it can be used to uniquely identify a project
 >     }
 
 ## Retrieve project by ID
- `/project/id/{id}`
+ Endpoint: `/project/id/{id}`
  * requires a valid JWT
 ### INPUT
 >         {id}
@@ -132,7 +132,7 @@ Values can be any value so long as it can be used to uniquely identify a project
 >     }
 
 ## Retrieve data models
- `/project/downloads/datamodels/{id}`
+ Endpoint: `/project/downloads/datamodels/{id}`
  * requires a valid JWT
 ### INPUT
 >         {id}
@@ -149,7 +149,7 @@ Values can be any value so long as it can be used to uniquely identify a project
 >     }
 
 # Retrieve project zip files
- `/project/downloads/ziplinks/{id}`
+ Endpoint: `/project/downloads/ziplinks/{id}`
  * requires a valid JWT
 ### INPUT
 >         {id}
@@ -163,7 +163,7 @@ Values can be any value so long as it can be used to uniquely identify a project
 >     }
 
 ## Retrieve project's screenshots
- `/project/downloads/screenshots/{id}`
+ Endpoint: `/project/downloads/screenshots/{id}`
  * requires a valid JWT
 ### INPUT
 >         {id}
@@ -180,7 +180,7 @@ Values can be any value so long as it can be used to uniquely identify a project
 
 # POST Mappings
 ## Add a project
- `/project/`
+ Endpoint: `/project`
  * requires a valid JWT
 ### INPUT
 >         {
@@ -313,7 +313,7 @@ Values can be any value so long as it can be used to uniquely identify a project
 
 # PUT Mappings
 ## Update project info
- `/project/{id}`
+ Endpoint: `/project/{id}`
  * requires a valid JWT
  * Must have role of ADMIN
 ### INPUT
@@ -360,7 +360,7 @@ Values can be any value so long as it can be used to uniquely identify a project
 
 # DELETE Mappings
 ## Delete a project
- * `/project/id/{id}`
+ Endpoint: `/project/id/{id}`
  * requires a valid JWT
 ### INPUT
 >         {id}
