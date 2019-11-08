@@ -41,7 +41,7 @@ private static Integer[] intCases = {null, 1};
 ```
 ```
 @Theory
-method(@FromDataPoints("Integer Cases") Integer input)
+public void method(@FromDataPoints("Integer Cases") Integer input)
 ```
 # Integration Test
 ## SpringRunner
