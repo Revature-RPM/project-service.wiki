@@ -3,5 +3,5 @@
 * [[Exceptions|Exceptions]]
 * [[Project Service|Project Service]]
 * [[Testing|Testing]]
-* [[Spring AOP|Spring AOP]]
+* [[Spring AOP|Spring Aspect Oriented Programming]]
 * [[Unit Tests|Unit Tests]]
