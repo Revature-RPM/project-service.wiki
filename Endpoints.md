@@ -1,7 +1,10 @@
 Listed below are the available endpoints for the `project-service` with inputs, outputs, and exceptions.
 **NOTE:** The documented request mapping use usage message notation to differentiate between required and optional parameters. You can read more about it [here](https://en.wikipedia.org/wiki/Usage_message). Path variables in mappings are enclosed in braces, `{}`.
 
-##### Table of Contents
+<details>
+  <summary>Table of Contents</summary>
+<p>
+
 1. [GET Mappings](#get-mappings)
      1. [Find by property or all](#find-by-property-or-all)
           1. [Input](#input)
@@ -42,6 +45,8 @@ Listed below are the available endpoints for the `project-service` with inputs, 
           1. [Input](#input-8)
           2. [Output](#output-8)
           3. [Exceptions](#exceptions-8)
+</p>
+</details>
 
 # GET Mappings
 ## Find by property or all
