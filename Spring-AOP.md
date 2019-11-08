@@ -42,7 +42,7 @@ Here is an example from the RPM auth-service:
   }
 ```
 
-# Resources
+# Resources on AOP
 
 Baeldung provides a good, simplified [overview](https://www.baeldung.com/spring-aop) of Spring AOP. More in-depth information can be found in the official Spring AOP [documentation](https://docs.spring.io/spring/docs/2.0.x/reference/aop.html). For a complete overview of SLF4J's logback capabilities see its [documentation](http://logback.qos.ch/documentation.html).
 
