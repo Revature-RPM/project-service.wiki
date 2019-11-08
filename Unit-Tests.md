@@ -52,10 +52,10 @@ method(@FromDataPoints("Integer Cases") Integer input)
 ### [Theories](https://junit.org/junit4/javadoc/4.12/org/junit/experimental/theories/Theories.html)
 ### [Spring Runner](https://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/test/context/junit4/SpringJUnit4ClassRunner.html)
 ```
-                                              ^
-                                            /   \
-                                           /     \
-                                           \     /
-                                            \   /
-                                              v
+                                          ^
+                                        /   \
+                                       /     \
+                                       \     /
+                                        \   /
+                                          v
 ```
