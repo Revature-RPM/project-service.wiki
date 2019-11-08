@@ -4,25 +4,6 @@ Welcome to the project-service wiki!
 
 This service provides our application with the functionality to process client-side input through exposed endpoints in a RESTful manner. User input explicitly references the `project-service` endpoints, passes JSON and FormData information, and then get, add, update, or delete project information on the server-side.
 
-# Complete and Incomplete Functionality
-
-The following is a list of tasks that need to be completed, the items that are checked have been completed:
-
-- [x] A trainer or admin can add a new project.
-- [x] A trainer or admin can retrieve all projects.
-- [x] A trainer or admin can retrieve specific projects.
-- [x] A trainer or admin can update a specific project.
-- [x] An admin can delete a specific project.
-- [x] An admin can update the status of a specific project.
-- [x] Spring Security implementation to protect endpoints from direct access
-- [ ] Implement Swagger for API documentation
-- [ ] Trainer shouldn't be a string, but it should take in multiple trainer objects that is retrieved from a UserService(Not implemented).
-- [x] Include transactional annotations to specify propagation and isolation levels on ProjectService.
-- [x] When you download or upload screenshots or zip files meaningfully exceptions must be thrown.
-- [x] Screenshots are saved within file system. It should only be saved temporarily then deleted.
-- [x] Patch method to upload the zip file and screenshots.
-- [x] ProjectDTO should have a builder pattern to reduce complexity of this object's creation.
-
 # Spring Security
 
 The `project-service` employs Spring Security which allows us to restrict endpoints based on whether or not the use has a JWT (JSON Web Token) in the Authorization Header of the request. More information on Spring Security can be found [HERE](https://github.com/Revature-RPM/auth-service/wiki/Spring-Security).
