@@ -5,7 +5,3 @@ Submitting a project requires screenshots, a datamodel, and zipLinks. The servic
 # Data Models, Screenshots, Zip Download 
 
 When a request is made from the codebase viewer in the front-end to view a file, the request is passed to the appropriate endpoint and then the controller passes this request off to the appropriate service. The service searches for a project by the provided project ID. Once found, the project object's `project.getScreenShots()`, `project.getDataModels` and `project.getZipLinks` methods are invoked to get the respective URLs. Each URL is then split, `website/bucket/keyName` to extract the key's name. That key name is passed to the Storage service to download the file, `downloadFile(keyName)` from the S3 bucket. The file is then returned as a stream of bytes to the controller, which converts the file to its proper representation (with the exception of `Screenshots`). `ZipLinks` are returned to the front-end as an array of bytes. while `dataModel` is returned as a stream of bytes. Screenshots are currently sent back as a stream of ASCII values that go from 0 to 127 and then overflow to -128.
-
-
-# Zip Upload
-When you submit a project you should include one or more URLs for your project's GitHub repositories. The service expects them in the `zipLinks` of `FormData` you post to `/projects`. On the Project object returned from the upload, expect different `zipLinks` having URLs for zip archives of each of your repositories, stored in a remote S3 bucket.
