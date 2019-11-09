@@ -4,7 +4,7 @@ Upon submitting a project via a POST request, the request will be routed to the 
 
 # Updating Projects
 
-Only **admins**  can update projects. Projects can be updated by sending a valid project as a PUT request. The fields will be validated before the project is updated in the database. Should any field be invalid, boolean value of false will be returned.
+Only **admins**  can update projects. Projects can be updated by sending a valid project as a PUT request. The fields will be validated before the project is updated in the database. Should any field be invalid, a boolean value of false will be returned.
 
 # Data Models, Screenshots and Zip  Upload
 
