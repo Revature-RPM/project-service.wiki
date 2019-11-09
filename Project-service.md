@@ -12,11 +12,3 @@ When you submit a project you can include screenshots from your production appli
 
 # Zip Upload
 When you submit a project you should include one or more URLs for your project's GitHub repositories. The service expects them in the `zipLinks` of `FormData` you post to `/projects`. On the Project object returned from the upload, expect different `zipLinks` having URLs for zip archives of each of your repositories, stored in a remote S3 bucket.
-
-# Exceptions
-There are two exceptions within the controller of the project-service:
-*  ProjectNotFoundException (NOT_FOUND)
-*  ProjectNotAddedException (BAD_REQUEST)
-*  InvalidStatusException (BAD_REQUEST)
-
-The models for these exceptions can be found in the "com.rpm.exceptions" package. There is also a model for 'ProjectErrorResponses" that can be found in the "com.rpm.models' package. The exceptions are thrown as a result of incorrect id's specified in the endpoints or missing information when adding a project. [More Information](https://github.com/Revature-RPM/project-service/wiki/Exceptions)
