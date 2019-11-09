@@ -45,13 +45,3 @@ Here is an example from the RPM `project-service`:
 # Resources on AOP
 
 Baeldung provides a good, simplified [overview](https://www.baeldung.com/spring-aop) of Spring AOP. More in-depth information can be found in the official Spring AOP [documentation](https://docs.spring.io/spring/docs/2.0.x/reference/aop.html). For a complete overview of SLF4J's logback capabilities see its [documentation](http://logback.qos.ch/documentation.html).
-
-# Other Links
-1. [https://www.boraji.com/java-8-predicate-example](https://www.boraji.com/java-8-predicate-example)
-2. [https://en.wikipedia.org/wiki/Regular_expression](https://en.wikipedia.org/wiki/Regular_expression)
-3. [https://www.baeldung.com/spring-aop](https://www.baeldung.com/spring-aop)
-4. [https://docs.spring.io/spring/docs/2.0.x/reference/aop.html](https://docs.spring.io/spring/docs/2.0.x/reference/aop.html)
-
-
-
-    
