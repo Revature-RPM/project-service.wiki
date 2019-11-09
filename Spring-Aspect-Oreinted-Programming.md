@@ -1,12 +1,12 @@
 # Overview of AOP and Logging
 
-Spring AOP is Spring's implementation of Aspect Oriented Programming. The main keywords to know include aspect, joinpoint, pointcut, and advice. Within RPM, Spring AOP is used for basic logging. The `auth-service` and `project-service` implement an `AuthAspects.java` and `ProjectAspects.java` within their `com.revature.rpm.aop` packages. The current aspect methods are a framework for future batches to modify. They currently print messages to the console as well as to a files called `ProjectService.log` and `AuthService.log` in the `logs` folder found at the root of the respective service. The aspects currently implement logging via SLF4J's logback. The logging configuration file can be found in `src/main/resources/logback.xml`. The log files currently use a rolling file appender with a rolling policy. Logs will be automatically moved into `logs/archived` and compressed into a .zip archive whenever specific conditions are met. Currently, files are archived every day at midnight. However, they will be archived prematurely once they reach 10MB in size. Archived logs are kept for a maximum of 60 days. If the total size of all archived logs combined reaches 20GB, they will be automatically deleted, with the oldest log taking precedence.
+Spring AOP is Spring's implementation of Aspect Oriented Programming. The main keywords to know include aspect, joinpoint, pointcut, and advice. Within RPM, Spring AOP is used for basic logging. `project-service` implements `ProjectAspects.java` within the `com.revature.rpm.aop` package. The current aspect methods are a framework for future batches to modify. They currently print messages to the console as well as to a file is called `ProjectService.log`in the `logs` folder found at the root of the service. The aspect currently implements logging via SLF4J's logback. The logging configuration file can be found in `src/main/resources/logback.xml`. The log files currently use a rolling file appender with a rolling policy. Logs will be automatically moved into `logs/archived` and compressed into a .zip archive whenever specific conditions are met. Currently, files are archived every day at midnight. However, they will be archived prematurely once they reach 10MB in size. Archived logs are kept for a maximum of 60 days. If the total size of all archived logs combined reaches 20GB, they will be automatically deleted, with the oldest log taking precedence.
 
 # Aspect
 
 The aspect is the singular concern of AOP, similar to how objects are the single units of OOP. An aspect is a single task that may be repeated in multiple methods and layers of the application. A simple example may include printing out to the console the names of methods being called. A more useful version of this would be logging inputs and outputs of methods.
 
-Within RPM there are two aspects: AuthAspects in the `auth-service` and ProjectAspects in the `project-service`. These log information before methods, after returning from methods, and whenever exceptions are thrown.
+The aspect found in `project-service` logs information before methods, after returning from methods, and whenever exceptions are thrown.
 
 # Join Points
 
@@ -31,7 +31,7 @@ An "advice" is an action taken by an aspect at a particular joinpoint.
     If the method contains logic for printing to the console, the advice will determine whether
     the the printout occurs before or after the methods is executed during runtime.
 
-Here is an example from the RPM auth-service:
+Here is an example from the RPM `project-service`:
 ```java
   @Before("logAll()")
   public void logMethodStart(JoinPoint jp) {
