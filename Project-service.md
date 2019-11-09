@@ -6,6 +6,10 @@ Upon submitting a project via a POST request, the request will be routed to the 
 
 Only **admins**  can update projects. Projects can be updated by sending a valid project as a PUT request. The fields will be validated before the project is updated in the database. Should any field be invalid, a boolean value of false will be returned.
 
+# Deleting Projects
+
+Projects can be deleted by sending a valid ID as a DELETE request. The fields will be validated before the project is deleted. Should any field be invalid, a boolean value of false will be returned.
+
 # Data Models, Screenshots and Zip  Upload
 
 Submitting a project requires screenshots, a datamodel, and zipLinks. The service expects one or more screenshot(s), data model(s) and URLs to a project's GitHub repository in the `screenShots`, `dataModels` and `zipLinks` of FormData, respectively. Upon pressing the `Submit` button on the project submission page, screenshots and data models are sent as MultipartFiles in a POST request to `/project/`. Links are sent as comma separated strings. Successful project submission returns a new project, which contains URLs for screenshots, data models and zip archives.
