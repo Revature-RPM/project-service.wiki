@@ -21,7 +21,7 @@ S3 buckets allow for static data to be stored in the cloud via AWS. To create a 
 6. For `Choose a Service` choose S3
 7. Under `Actions` select `All S3 actions (s3:*)`.
    1. **Note:** Instead of choosing all actions, it is probably better to be more granular with permissions. However, since this is purely a testing environment, selecting all actions is fine. However, when ready for production, it's strongly advised to add additional restrictions.
-8. Under `Resources` select `Add ARN` under `Bucket`. A prompt will appear asking for the bucket name and its ARN. If you do not have an S3 bucket, you'll need to [create one](https://github.com/Revature-RPM/project-service/wiki/_new#creating-an-s3-bucket). The ARN of the bucket will be required. If you don't have the ARN copied, follow the sub-bullets. Otherwise, jump to step 9.
+8. Under `Resources` select `Add ARN` under `Bucket`. A prompt will appear asking for the bucket name and its ARN. If you do not have an S3 bucket, you'll need to create one. The ARN of the bucket will be required. If you don't have the ARN copied, follow the sub-bullets. Otherwise, jump to step 9.
    1. Navigate to the S3 service page (make a new tab so your progress above will be saved).
    2. Click the check box beside the bucket being used for RPM's development.
    3. In the sidebar that appears, click `Copy Bucket ARN` and paste it into a text file.
