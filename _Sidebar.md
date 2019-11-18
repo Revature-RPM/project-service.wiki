@@ -1,4 +1,5 @@
 * [[Home|Home]]
+* [[Required Configurations|Required Configurations]]
 * [[Endpoints|Endpoints]]
 * [[Exceptions|Exceptions]]
 * [[Project Service|Project Service]]
