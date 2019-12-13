@@ -26,6 +26,10 @@ Listed below are the available endpoints for the `project-service` with inputs, 
           1. [Input](#input-5)
           2. [Output](#output-5)
           3. [Exceptions](#exceptions-5)
+     6. [Generate Presigned Screenshot URLs By Project ID](#generate-project-screenshot-urls)
+          1. [Input](#input-9)
+          2. [Output](#output-9)
+          3. [Exceptions](#exceptions-9)
 2. [POST Mappings](#post-mappings)
      1. [Add a Project](#add-a-project)
           1. [Input](#input-6)
@@ -176,6 +180,24 @@ Values can be any value so long as it can be used to uniquely identify a project
 >         "status": 404,
 >         "message": "There is no project with id: 5dc, in the database.",
 >         "timeStamp": 1573179780416
+>     }
+
+## Generate Presigned Screenshot URLs By Project ID
+ Endpoint: `/project/{id}/screenshots`
+ * requires a valid JWT
+### INPUT
+>         {id}
+### OUTPUT
+>         {
+>             "url": String,
+>             "url": String,
+>              ...
+>         }
+### EXCEPTIONS 
+>      {
+>           "status": 404,
+>           "message": "There is no project with id: {id}, in the database.",
+>           "timeStamp": 1573166018047
 >     }
 
 # POST Mappings
