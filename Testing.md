@@ -18,7 +18,7 @@ Test coverage spans most of the application ranging from general to specific tes
      * Integration tests to test how our controller handled the requests and responses. 
 * Proper method execution.
 
-## **LocalStack AWS Testing**
+## LocalStack AWS Testing
 
 **LocalStack: Testing AWS Services locally.**
 * Software that can be used for mocking AWS cloud services on local machines.
